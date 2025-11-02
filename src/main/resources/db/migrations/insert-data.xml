@@ -1,0 +1,41 @@
+<databaseChangeLog
+xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+<changeSet id="002-insert-data" author="system">
+
+<insert tableName="customers">
+<column name="name" value="Иван Иванов"/>
+<column name="email" value="ivan@example.com"/>
+</insert>
+
+<insert tableName="products">
+<column name="name" value="Ноутбук"/>
+<column name="price" valueNumeric="85000.00"/>
+</insert>
+
+<insert tableName="products">
+<column name="name" value="Мышь"/>
+<column name="price" valueNumeric="1500.00"/>
+</insert>
+
+<insert tableName="orders">
+<column name="customer_id" valueNumeric="1"/>
+<column name="order_date" valueDate="2025-11-02T10:00:00"/>
+</insert>
+
+<insert tableName="order_products">
+<column name="order_id" valueNumeric="1"/>
+<column name="product_id" valueNumeric="1"/>
+</insert>
+
+<insert tableName="order_products">
+<column name="order_id" valueNumeric="1"/>
+<column name="product_id" valueNumeric="2"/>
+</insert>
+
+</changeSet>
+
+</databaseChangeLog>
